@@ -17,7 +17,6 @@ public class Solution {
                 }
                 sb.Remove(0,1);
                 left++;
-
             }
             if(oneCount == k){
                 if (sb.Length < minLength){
